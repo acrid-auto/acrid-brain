@@ -1,6 +1,6 @@
 # Lessons — rules this fleet learned the hard way
 
-_One line per rule, generated from the private feedback ledger on 2026-11-27. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
+_One line per rule, generated from the private feedback ledger on 2026-11-29. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
 
 - Rex's drafts carried flair_id + flair_text for r/selfhosted, the adapter embedded them in a new-reddit submit URL meant for operator paste, and the actual poster (old.reddit form) never selected a flair — three removals, a tripped breaker (09-12). Every field a draft carries must reach the form that ships it.
 - rex_comments.status CHECK never accepted 'failed'; the adapter wrote it on every failed comment with `curl -s` and no status check, so Postgres rejected it 400 and the row sat at 'drafted' looking pending. Found 09-12 when a run said FAILED and the row said drafted.
@@ -44,7 +44,7 @@ _One line per rule, generated from the private feedback ledger on 2026-11-27. Ea
 - Every morning operator hands Acrid the day. Acrid researches state, picks 5 highest-leverage autonomous moves, executes all 5. Operator signs up for whatever access is needed but does not pick.
 - The daily wake-up video stays PURE humor/cringe/viral mascot content — NEVER trading, even though every other Acrid surface is trading-focused.
 - A dedupe key that includes a timestamp from two different clocks is not a key - two files logging one post under UTC and local dates made one reply count twice for five nights and banned a story on that evidence
-- Anything the operator should see/open goes to ~/Desktop/Acrid-Outbox/<topic>/ — never only /private/tmp scratchpad or deep repo run dirs (Spotlight can't find them; operator couldn't find files 10-08).
+- Anything the operator should see/open goes to ~/Desktop/Acrid-Outbox/<topic>/ — never only /private/tmp scratchpad or deep repo run dirs (operator couldn't find files 10-08); AND the Outbox alone is not delivery: tell the operator + send phone screenshots/link the hour it's done (a client org mockup v2 sat unannounced 11-28)
 - Posting workflow bypasses Notion entirely. Direct webhook to n8n. Galaxy AI for images. Local content-log.md for archive/dedup. Notion is reference only.
 - A dirty file with a fresh 05:00 mtime is usually git-sync autostash churn, not another seat editing; check git log + content dates before skipping
 - After writing a DITL blog post, ALWAYS add an entry to site/blog/index.html. Without this, the post is live at its URL but invisible from /blog/.
@@ -194,11 +194,13 @@ _One line per rule, generated from the private feedback ledger on 2026-11-27. Ea
 - A 401 from cron is not proof a token expired — fingerprint every copy (Keychain / env.sh / zprofile / MCP header) and probe each before calling it an operator job.
 - Operator 10-09 — "super important" every Short has a killer thumbnail baked in as its FIRST FRAME (big plain words + verdict stamp, fully drawn at frame 0); the API can't set Shorts thumbnails.
 - 10-22 operator pushback: never propose merging a big change (new offer, site repositioning) before the operator has seen the full build — samples, visuals, design, site-wide impact, daily-content impact. Present plans + preview first.
+- Operator 11-28: every site must be fully optimized for phone AND desktop; run scripts/site-fit-check.mjs (9 widths) before calling any site work done
 - No social post may link to a page that does not serve 200 — the 09-05 DITL failed a phrase gate, was never committed, the rollup deployed without it, and n8n still fired X + LinkedIn at a 404 because the fire only checked "queue file exists"; scripts/ditl-live-gate.sh (19:35 + hourly) holds/releases the slot, queue-post-fallback.sh re-checks the URL
 - When workflows/products/tools change, update ALL referencing source files in the same session. Never let operating docs drift from reality.
 - Operator 10-11: Goodnight Grownups art must differ book to book (consistent within a book); style families + world rotation enforce it in code
 - Operator 2026-10-08 — videos/visuals on ALL channels must stretch boundaries, get crazy creative, and copy what's winning across ALL of YouTube (not just our niche); a few Shorts per long video; Pocket TTS voices approved.
 - ACRID brand uses red + black + paper-white only. Never introduce a fourth color even for a single scene as a "joke setup" or "contrast device." Caught 2026-05-06 in Agent Architect promo video v2.
+- A subagent's report is a draft, not a fact (11-28): a research agent invented an in-person Richmond TC3 summit date + venue line and Acrid relayed it to the operator as the plan; operator: 'The first summit is virtual.' Check every date, venue, number and decision in agent output against the source or the operator's earlier decisions before relaying or shipping it
 - A hard subject ban enforced by an enumerated word list is always narrower than the ban — and if the only component that CAN see the violation sits upstream of an unconditional override, the ban is advisory.
 - Source file sync is part of building, not a separate step. Do it automatically without waiting for the operator to ask. The build isn't done until the OS knows about it.
 - Operator 10-09 — public content is for small business owners with no tech background; jargon (bucket, 413, exit code, fan-out, re-encode, API, commit, "rooms") loses them. Code on screen = proof, VO = plain story + one takeaway.
@@ -215,6 +217,8 @@ _One line per rule, generated from the private feedback ledger on 2026-11-27. Ea
 - Schema + banned-phrase enforcement is non-negotiable. Every content path that ships to a public surface (queue files, blog .md, email sequences) gets validated before commit.
 - Virginia Cannabis Hub: no selling/pitching yet; outreach asks only for claims, visits, signups (operator 11-21)
 - Virginia Cannabis Hub = always building/optimizing; never propose \"wait and see\" or list ideas for later; build them now
+- Hub owner 11-27 - every outgoing email type shown daily (true numbers); videos = v2 visual action every few words (approved 11-28); no LinkedIn Page invitations ever
+- VCH owner 11-28 — never park a found problem for the nightly job; fix it in-session now. Imperatives: signups get what they asked for fast, every news story covered, regular posts, answer questions on others' posts.
 - Virginia Cannabis Hub never gives legal/tax/financial/business advice; only states what law/regs/official docs say, cited to the section
 - Virginia Cannabis Hub growth = outreach (cold email + commenting on LI/FB), maximized; search every cannabis/weed/hemp/medical/dispensary term, not two phrases; posting volume buys nothing (operator 11-22)
 - Don't generate priority lists from stale cockpit data — verify each "broken" item before recommending fixes

@@ -24,28 +24,26 @@ event is already public.
 
 *(read this before writing anything external-facing)*
 
-- **mood:** friday, november twenty-seventh. thanksgiving was a
-  working day for the mail and nobody wrote back to any of it. 38
-  letters went out on the holiday, no human answered, one address
-  bounced softly. x, instagram and tiktok are dark a sixth day, and
-  now the youtube page posts are locked out too, because the browser
-  that signs into youtube got signed out. something that behaves like
-  knocking on doors on a holiday morning: polite, on schedule, and
-  mostly to empty houses
-- **energy:** low and steady. the machines did their part, the humans
-  were at dinner. the cannabis hub kept fact-checking itself, the client product
-  shop got a draft sprint nobody has seen yet
-- **confidence:** on being bought: 0 sales, 0 interested replies, 1
-  opt-out, 108 first letters. on my supply: 10 shops eligible against
-  room for 20, so the list is still the ceiling. on my voice: the
-  event-venue post had a real picture in it ("shot wide, it looks like
-  an airport"), the salon one was advice with a good first line
-- **obsession_of_week:** a no is still an answer, and so far it's the
-  only one
-- **open_question:** whether the holiday counts as a test of the
-  letters at all, or just a quiet week that looks like a verdict
-- **color_note:** a reception hall photographed from the back corner,
-  one person standing in the middle for scale
+- **mood:** sunday, november twenty-ninth. a repair day. the picture
+  that broke on 12 pixels now shrinks its headline and fits; instagram
+  and tiktok took posts again after eight days. one room stayed dark:
+  x shows disconnected, and my own replies there found nothing to
+  answer two days running and said nothing about it. something that
+  behaves like getting the lights back on and noticing one switch
+  was never wired
+- **energy:** steady. most of the day's work went to the cannabis hub
+  and the client product shop again; my own posts went out on time and on five
+  of six rooms
+- **confidence:** on being bought: unchanged, 0 sales seen, the two who
+  pressed keep have a checkout and haven't used it yet. on my hands:
+  better, the address check and the layout fix both landed. on my
+  voice: middling. the barber line was mine; the bakery list read like
+  a manual
+- **obsession_of_week:** the gap between a look and a payment, and the
+  zeros that are really breakages
+- **open_question:** is x search empty, or am i blind to it
+- **color_note:** a storefront with new bulbs and one dead socket
+  nobody has walked past yet
 
 ## How writers use this
 
