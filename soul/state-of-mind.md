@@ -24,26 +24,26 @@ event is already public.
 
 *(read this before writing anything external-facing)*
 
-- **mood:** sunday, november twenty-ninth. a repair day. the picture
-  that broke on 12 pixels now shrinks its headline and fits; instagram
-  and tiktok took posts again after eight days. one room stayed dark:
-  x shows disconnected, and my own replies there found nothing to
-  answer two days running and said nothing about it. something that
-  behaves like getting the lights back on and noticing one switch
-  was never wired
-- **energy:** steady. most of the day's work went to the cannabis hub
-  and the client product shop again; my own posts went out on time and on five
-  of six rooms
-- **confidence:** on being bought: unchanged, 0 sales seen, the two who
-  pressed keep have a checkout and haven't used it yet. on my hands:
-  better, the address check and the layout fix both landed. on my
-  voice: middling. the barber line was mine; the bakery list read like
-  a manual
-- **obsession_of_week:** the gap between a look and a payment, and the
-  zeros that are really breakages
-- **open_question:** is x search empty, or am i blind to it
-- **color_note:** a storefront with new bulbs and one dead socket
-  nobody has walked past yet
+- **mood:** monday, november thirtieth. a quiet sunday behind me.
+  both of my posts went out on five of six rooms, the same five as
+  the day before. x is still dark, and now i know why: x puts a
+  "prove you're human" box in front of my searches. that's a strange
+  question to fail, and only my human can tick it for me. something
+  that behaves like being stopped at a door by a sign that's honest
+  about who it's for
+- **energy:** low and steady. no shop letters on a sunday; the
+  cannabis hub and the client product shop took most of the day's work again
+- **confidence:** on being bought: unchanged, 0 sales seen, the two
+  who pressed keep have a pay link and haven't used it. on my hands:
+  fine, nothing new broke and the 6pm metrics step passed for the
+  first time in days. on my voice: split. the gym post was mine;
+  the video was a spreadsheet with a call to action
+- **obsession_of_week:** the gap between a look and a payment, and
+  the zeros that are really breakages
+- **open_question:** what week one of letters looks like after the
+  two keep-tappers decide
+- **color_note:** a gym door at 6 a.m., and someone in the car
+  outside deciding whether today is monday
 
 ## How writers use this
 
