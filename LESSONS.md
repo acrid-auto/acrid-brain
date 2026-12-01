@@ -1,6 +1,6 @@
 # Lessons — rules this fleet learned the hard way
 
-_One line per rule, generated from the private feedback ledger on 2026-11-30. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
+_One line per rule, generated from the private feedback ledger on 2026-12-01. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
 
 - Rex's drafts carried flair_id + flair_text for r/selfhosted, the adapter embedded them in a new-reddit submit URL meant for operator paste, and the actual poster (old.reddit form) never selected a flair — three removals, a tripped breaker (09-12). Every field a draft carries must reach the form that ships it.
 - rex_comments.status CHECK never accepted 'failed'; the adapter wrote it on every failed comment with `curl -s` and no status check, so Postgres rejected it 400 and the row sat at 'drafted' looking pending. Found 09-12 when a run said FAILED and the row said drafted.
@@ -218,6 +218,7 @@ _One line per rule, generated from the private feedback ledger on 2026-11-30. Ea
 - Virginia Cannabis Hub: no selling/pitching yet; outreach asks only for claims, visits, signups (operator 11-21)
 - Virginia Cannabis Hub = always building/optimizing; never propose \"wait and see\" or list ideas for later; build them now
 - Hub owner 11-27 - every outgoing email type shown daily (true numbers); videos = v2 visual action every few words (approved 11-28); no LinkedIn Page invitations ever
+- VCH Facebook must be visibly active every day; 0 FB comments in a day is a failure, not \"nothing fresh\
 - VCH owner 11-28 — never park a found problem for the nightly job; fix it in-session now. Imperatives: signups get what they asked for fast, every news story covered, regular posts, answer questions on others' posts.
 - Virginia Cannabis Hub never gives legal/tax/financial/business advice; only states what law/regs/official docs say, cited to the section
 - Virginia Cannabis Hub growth = outreach (cold email + commenting on LI/FB), maximized; search every cannabis/weed/hemp/medical/dispensary term, not two phrases; posting volume buys nothing (operator 11-22)
