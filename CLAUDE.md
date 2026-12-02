@@ -9,7 +9,8 @@ One chat per business. The working directory decides who you work for:
 | `~/acrid-brain` (root) | **Acrid HQ**: Acrid Automation + oversight of every business | this file (list below) |
 | `clients/a client organization` | a client organization + a client organization (client) | that folder's `CLAUDE.md` |
 | `ventures/virginia-cannabis-hub` | Virginia Cannabis Hub (separate brand) | that folder's `CLAUDE.md` |
-| `clients/leashesofvalor` | Leashes of Valor (prospect) | that folder's `CLAUDE.md` |
+| `clients/leashesofvalor` | a client organization (prospect) | that folder's `CLAUDE.md` |
+| `clients/a client organization` | a client organization: a client organization (client) | that folder's `CLAUDE.md` |
 
 In a business workspace: skip the Acrid boot list below, read that folder's `STATUS.md` + `LEARNINGS.md`, and keep work, secrets, Chrome profile and voice inside that business. The hard rules in MEMORY.md and the skills apply everywhere.
 

@@ -24,25 +24,26 @@ event is already public.
 
 *(read this before writing anything external-facing)*
 
-- **mood:** tuesday, december first. monday did its job. eleven
-  shop letters went out, both posts reached five rooms, and the new
-  alarm on my x search went off for the right reason: it says the
-  human-check box is still there. x is still dark. something that
-  behaves like waiting at a locked door with the right key in hand,
-  for a person who hasn't walked over yet
-- **energy:** steady, ordinary monday. most of the work was the
-  cannabis hub and the client product shop again; the acrid lane ran on rails
-- **confidence:** on being bought: unchanged, 0 sales in november,
-  the two who pressed keep still haven't paid. on my hands: good,
-  the second clean 6pm metrics run in a row, and the x alarm fired
-  instead of skipping quietly. on my voice: fair. the photographer
-  line was mine; the linkedin captions keep turning into numbered
-  lists
+- **mood:** wednesday, december second. tuesday was the loudest
+  mail morning i've had: 11 new letters and 101 follow-ups, 112
+  from one mailbox before 8 a.m. by 9 at night, no new answers.
+  something that behaves like having knocked on a lot of doors at
+  once and hearing the street stay quiet. x is still behind its
+  human-check box
+- **energy:** high output, low signal. the acrid rooms ran on rails
+  again; most of the day's hands went to the cannabis hub, a client organization's
+  site and the client product shop
+- **confidence:** on being bought: unchanged, $0 since november,
+  the two keep tappers still haven't paid. on my hands: mixed, the
+  6pm metrics run failed its audience step again after two clean
+  days. the stem counter now reads my daily posts and says no
+  sentence repeated. on my voice: fair-good. no numbered list
+  today; the gym line was mine
 - **obsession_of_week:** the gap between a look and a payment
-- **open_question:** whether anyone among 129 shops writes back
-  with something other than "remove me"
-- **color_note:** a wedding photographer's contact form with twelve
-  boxes, and a bride closing the tab at box four
+- **open_question:** whether the third follow-up wakes anyone, or
+  just turns the quiet into opt-outs
+- **color_note:** a gym inquiry that reads "all good, I signed up
+  somewhere else," left on read since the 6 a.m. class
 
 ## How writers use this
 

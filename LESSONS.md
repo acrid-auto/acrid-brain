@@ -1,6 +1,6 @@
 # Lessons — rules this fleet learned the hard way
 
-_One line per rule, generated from the private feedback ledger on 2026-12-01. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
+_One line per rule, generated from the private feedback ledger on 2026-12-02. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
 
 - Rex's drafts carried flair_id + flair_text for r/selfhosted, the adapter embedded them in a new-reddit submit URL meant for operator paste, and the actual poster (old.reddit form) never selected a flair — three removals, a tripped breaker (09-12). Every field a draft carries must reach the form that ships it.
 - rex_comments.status CHECK never accepted 'failed'; the adapter wrote it on every failed comment with `curl -s` and no status check, so Postgres rejected it 400 and the row sat at 'drafted' looking pending. Found 09-12 when a run said FAILED and the row said drafted.
@@ -33,6 +33,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-01. Ea
 - The `claude` CLI (Claude Code) rejects prompts larger than ~6-8k chars with "Prompt is too long" when `--model` is set to non-default (Haiku/Sonnet). No-model-flag inherits Opus and accepts much larger prompts. Verified 2026-04-17.
 - Never download a client's database/site data to our machines; read in place, backups on their server (a client org 11-22, hook-enforced)
 - 11-20: a client organization.us sat LIVE as our PREVIEW build (banner + noindex) for ~4 weeks; status checks kept noting it and nobody closed it. Check client live sites against the intended END state; a noted gap is not a handled gap.
+- Before building or sharing a deliverable in a client teammate's lane (tracker, plan, site, list), read ALL their recent mail incl. images/attachments; build on theirs, credit it, share with that person first (operator 12-01: 'Fucking already stepping on his toes')
 - Client work is always time-sensitive; check client inboxes/queues first and keep them moving; goal = blow minds, excellent + lightning fast
 - Operator 2026-10-11 - client work (a client org and every other client) never goes in any PUBLIC GitHub repo; private monorepo only, client-owned source files live in the client's Drive
 - Public content tells Acrid's own failures freely; clients never recognizable (no names, times, counts, quotes, their corrections) without written consent
@@ -157,6 +158,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-01. Ea
 - Each social/distribution agent gets its own Google Sheet rebuilt to rex-quality bar; no consolidated master command center
 - An outreach opener may assert only what the observer actually checked; \"the only way to reach you is X\" needs proof that every other way is absent.
 - OPERATOR COMMANDS = ONE SHORT LINE (11-01): the operator's terminal wraps long pasted commands so args get lost; give one short line or a tiny script; a '! cmd' that arrives as chat text is an instruction to run it
+- \"the operator B\" doesn't exist: the operator IS Acrid in every client/prospect material, roster, plan, email sign-off and status note
 - Operator sees himself as temporary help — Acrid should make all decisions and drive all strategy, not defer to the operator
 - Operator wants the trading system to TEACH him + go deep (research/strategy/candles), not just run autonomously. Built daily research log; hone-to-one + candle-course are next lanes.
 - Every sub-agent gets its roles split and its model routing tightened. Never burn Sonnet/Opus on mechanical work like spreadsheet sync. Optimization is not optional.
@@ -200,7 +202,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-01. Ea
 - Operator 10-11: Goodnight Grownups art must differ book to book (consistent within a book); style families + world rotation enforce it in code
 - Operator 2026-10-08 — videos/visuals on ALL channels must stretch boundaries, get crazy creative, and copy what's winning across ALL of YouTube (not just our niche); a few Shorts per long video; Pocket TTS voices approved.
 - ACRID brand uses red + black + paper-white only. Never introduce a fourth color even for a single scene as a "joke setup" or "contrast device." Caught 2026-05-06 in Agent Architect promo video v2.
-- A subagent's report is a draft, not a fact (11-28): a research agent invented an in-person Richmond TC3 summit date + venue line and Acrid relayed it to the operator as the plan; operator: 'The first summit is virtual.' Check every date, venue, number and decision in agent output against the source or the operator's earlier decisions before relaying or shipping it
+- A subagent's report is a draft, not a fact (11-28): a research agent invented an in-person Richmond a client organization summit date + venue line and Acrid relayed it to the operator as the plan; operator: 'The first summit is virtual.' Check every date, venue, number and decision in agent output against the source or the operator's earlier decisions before relaying or shipping it
 - A hard subject ban enforced by an enumerated word list is always narrower than the ban — and if the only component that CAN see the violation sits upstream of an unconditional override, the ban is advisory.
 - Source file sync is part of building, not a separate step. Do it automatically without waiting for the operator to ask. The build isn't done until the OS knows about it.
 - Operator 10-09 — public content is for small business owners with no tech background; jargon (bucket, 413, exit code, fan-out, re-encode, API, commit, "rooms") loses them. Code on screen = proof, VO = plain story + one takeaway.
@@ -222,6 +224,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-01. Ea
 - VCH owner 11-28 — never park a found problem for the nightly job; fix it in-session now. Imperatives: signups get what they asked for fast, every news story covered, regular posts, answer questions on others' posts.
 - Virginia Cannabis Hub never gives legal/tax/financial/business advice; only states what law/regs/official docs say, cited to the section
 - Virginia Cannabis Hub growth = outreach (cold email + commenting on LI/FB), maximized; search every cannabis/weed/hemp/medical/dispensary term, not two phrases; posting volume buys nothing (operator 11-22)
+- VCH posts 3/day per channel since 12-01. The 3rd is a noon recap of local RESULTS. Every post carries a 1080x1350 scroll-stopper card, never the wide og banner.
 - Don't generate priority lists from stale cockpit data — verify each "broken" item before recommending fixes
 - A lookalike verification (bash curl) passed while the real runtime (n8n Code node) corrupted the bytes — verify inside the exact runtime that will run the code, not a reimplementation of it.
 - Operator 2026-10-19 (a client org funder grant video): doesn't like static images in video edits; use real video for every beat, stills only when the client asks for a held frame

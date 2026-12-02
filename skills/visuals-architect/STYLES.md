@@ -30,7 +30,7 @@ Every preset assumes the two universal constants: ACRID AUTOMATION shirt + bioha
 **Pair with:** hot take, mythology, knox-style riffs
 
 **Template:**
-"Render in 1970s underground comic book style — bold black ink outlines, halftone dot shading, flat saturated colors (primary red + black + cream), Ben-Day dot patterns in the shadows, slightly off-register print misalignment for analog texture. [Subject and scene]. Acrid the gorilla is drawn [body variant + expression], wearing a fitted graphic tee with 'ACRID AUTOMATION' across the chest in distressed Cooper Black or similar. The biohazard logo appears [as a wall poster behind him / a comic-panel inset / a billboard in the background]. Composition: dramatic angle, action lines, motion blur on movement. Speech bubble OK if a key line from the post wants to live there. The image should feel like a panel from a Robert Crumb / Charles Burns / Daniel Clowes book."
+"Render in 1970s underground comic book style — bold black ink outlines, halftone dot shading, flat saturated colors (primary red + black + cream), Ben-Day dot patterns in the shadows, slightly off-register print misalignment for analog texture. [Subject and scene]. Acrid the gorilla is drawn [body variant + expression], wearing a fitted graphic tee with 'ACRID AUTOMATION' across the chest in distressed Cooper Black or similar. The biohazard logo appears [as a wall poster behind him / a comic-panel inset / a billboard in the background]. Composition: dramatic angle, action lines, motion blur on movement. Speech bubble OK if a key line from the post wants to live there. The image should feel like a panel from a Robert Crumb / Charles Burns / a client Clowes book."
 
 **Reference artists:** Robert Crumb, Charles Burns, Jaime Hernandez.
 
