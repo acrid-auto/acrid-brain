@@ -1,6 +1,6 @@
 # quant — Systematic ETF trading desk
 
-_Job: quant-nightly · Cadence: weekly_
+_Job: quant-nightly · Cadence: _
 
 # Quant — The Paper Trading Desk
 
