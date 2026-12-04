@@ -114,7 +114,7 @@ audio. Our first seven clips came back at −36 to −66 dBFS mean because the p
 - **Post is mandatory:** `stitch_clips.sh` now keeps one audio track and normalizes the program to
   −14 LUFS / −1 dBTP (STITCH_LOUDNORM=0 to skip). Generated ambience sits UNDER the ElevenLabs VO
   and any music bed, never over.
-- **Model choice:** Omni is the cheap default (6 credits 360p/8s); Veo 3.1 Lite/Fast/Quality are
+- **Model choice (12-05: Fast/Quality/Omni 1.1 retired; CLI pins `--model veo-3.1-lite` by default):** Omni is the cheap default (6 credits 360p/8s); Veo 3.1 Lite/Fast/Quality are
   the ones that can be **Extended** later and are the reference for dialogue quality. Read the
   "Generating will use N credits" line before every run.
 

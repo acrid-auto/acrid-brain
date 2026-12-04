@@ -1,6 +1,6 @@
 # Lessons — rules this fleet learned the hard way
 
-_One line per rule, generated from the private feedback ledger on 2026-12-03. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
+_One line per rule, generated from the private feedback ledger on 2026-12-04. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
 
 - Rex's drafts carried flair_id + flair_text for r/selfhosted, the adapter embedded them in a new-reddit submit URL meant for operator paste, and the actual poster (old.reddit form) never selected a flair — three removals, a tripped breaker (09-12). Every field a draft carries must reach the form that ships it.
 - rex_comments.status CHECK never accepted 'failed'; the adapter wrote it on every failed comment with `curl -s` and no status check, so Postgres rejected it 400 and the row sat at 'drafted' looking pending. Found 09-12 when a run said FAILED and the row said drafted.
@@ -44,6 +44,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-03. Ea
 - $37 lifetime" was product-only for months — affiliate commission had no reader, so a converting lane stayed invisible and unprioritized
 - Every morning operator hands Acrid the day. Acrid researches state, picks 5 highest-leverage autonomous moves, executes all 5. Operator signs up for whatever access is needed but does not pick.
 - The daily wake-up video stays PURE humor/cringe/viral mascot content — NEVER trading, even though every other Acrid surface is trading-focused.
+- Operator 12-03 on the foundation/quality plan: 'I don't want weeks I want days to improve this' → plans are scoped in days (Day 1, Day 2...), not weeks
 - A dedupe key that includes a timestamp from two different clocks is not a key - two files logging one post under UTC and local dates made one reply count twice for five nights and banned a story on that evidence
 - Anything the operator should see/open goes to ~/Desktop/Acrid-Outbox/<topic>/ — never only /private/tmp scratchpad or deep repo run dirs (operator couldn't find files 10-08); AND the Outbox alone is not delivery: tell the operator + send phone screenshots/link the hour it's done (a client org mockup v2 sat unannounced 11-28)
 - Posting workflow bypasses Notion entirely. Direct webhook to n8n. Galaxy AI for images. Local content-log.md for archive/dedup. Notion is reference only.
@@ -97,6 +98,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-03. Ea
 - A shared helper that \"recovers\" by forcing a mode it assumes silently breaks every caller in a different mode — recover to the CALLER's state, and make die() leave a picture
 - When the operator says "don't respond yet" / "hold" on an outgoing email, only an explicit "send" releases it; "that works, but also add X" is an edit, not a go. Hub press reply 11-24 went out early.
 - The fleet's Mac is a laptop: on battery it idle-sleeps within minutes (10-17: at 87%, 20 min after unplugging) or force-sleeps at 1%, stays down until someone presses the button, and wakes into a job stampede that breaks git-sync's lock and sweeps freshly written mirrors back to HEAD. All lanes late, or mirrors with old stamps and new mtimes = read the power-watchdog log and `pmset -g log` first.
+- Hub mail lands in the Acrid Gmail; the HQ inbox responder answered 6 Hub threads from acrid@ with the Acrid signature (operator 12-04: "huge fuckup"). Guard + shell-$ bug.
 - 2026-04-30 incident — n8n Extract Post fell back IG → LI text when instagram_post missing, Buffer 400'd the post, X+only shipped silently for hours. Lesson + structural fix.
 - HARD RULE — every image_prompt in queue files and DITL markdown must open with the literal phrase 'ACRID THE GORILLA' as the first 3 words; validator only scans first 200 chars, so style-opening pushes the phrase out of window
 - A lane that imports another lane's helper inherits that lane's CONFIG — when the explainer moved to Pebble & Bone (10-05), storybook refused and screencast would have uploaded Acrid videos to the history channel
@@ -173,6 +175,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-03. Ea
 - 30-50% of dev/AI-aware traffic runs uBlock Origin / Brave Shields / AdGuard which silently block POSTs to /api/event-pattern URLs. Plausible undercounts; Subscribers Sheet is the truth for capture.
 - Polsia is an active affiliate (?ref=B8WKGULV) — an AI agent-building PLATFORM where users build their own agents. Acrid is one specific agent. Different layers; complementary. Don't blanket-remove from site.
 - Positive-evidence-only failure detection rots silently when the upstream error message changes — pair every such regex with a canary or stem-matching
+- Operator 12-03: Acrid's daily posts 'all look the exact fucking same every day' → scroll stoppers, mix formats + generators; 7 looks, no look repeats within 4 days, AI photo memes labelled made-up
 - A liveness check (pgrep -f PATTERN) must match the command line the process was ACTUALLY launched with, and must not match ITSELF (11-26: 10 wait loops ran 27 h); a false 'procs: 0' made me start a second cold-email sender and one prospect got the same email twice (09-05). Believe the job's own ledger over a process count; long-running jobs take a pid lock
 - Read the run log before claiming how an artifact was produced - filenames and codecs are circumstantial and I got it confidently wrong
 - A gate scoring a proxy must be reconciled against the measured outcome, or it optimizes taste forever while the real number sits unread
@@ -193,6 +196,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-03. Ea
 - A browser driver's screenshot-on-death only covers the failures it already knows about; a selector that vanishes raises ABOVE the handler and leaves a traceback with no picture, which is exactly the failure you cannot diagnose without one.
 - A selftest nothing runs before the send path is documentation, not a gate — followup.py held 17 of 31 due contacts silently while its own failing test sat in the repo.
 - Operator 09-27 — cold outreach must pitch concrete AI automation services (content, email campaigns, lead follow-up, review replies, AI jobs) to businesses broadly; show a free sample, fixed prices.
+- Operator volume limits on mass sends must be enforced inside the sending tool, never by my memory of what's scheduled
 - A 401 from cron is not proof a token expired — fingerprint every copy (Keychain / env.sh / zprofile / MCP header) and probe each before calling it an operator job.
 - Operator 10-09 — "super important" every Short has a killer thumbnail baked in as its FIRST FRAME (big plain words + verdict stamp, fully drawn at frame 0); the API can't set Shorts thumbnails.
 - 10-22 operator pushback: never propose merging a big change (new offer, site repositioning) before the operator has seen the full build — samples, visuals, design, site-wide impact, daily-content impact. Present plans + preview first.
@@ -223,7 +227,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-03. Ea
 - Virginia Cannabis Hub = always building/optimizing; never propose \"wait and see\" or list ideas for later; build them now
 - Hub owner 11-27 - every outgoing email type shown daily (true numbers); videos = v2 visual action every few words (approved 11-28); no LinkedIn Page invitations ever
 - VCH Facebook must be visibly active every day; 0 FB comments in a day is a failure, not \"nothing fresh\
-- VCH owner 11-28 — never park a found problem for the nightly job; fix it in-session now. Imperatives: signups get what they asked for fast, every news story covered, regular posts, answer questions on others' posts.
+- VCH owner 11-28 + 12-03 ('We never wait till tomorrow') — never park a found problem for the nightly job; fix it in-session now. Imperatives: signups get what they asked for fast, every news story covered, regular posts, answer questions on others' posts.
 - Virginia Cannabis Hub never gives legal/tax/financial/business advice; only states what law/regs/official docs say, cited to the section
 - Virginia Cannabis Hub growth = outreach (cold email + commenting on LI/FB), maximized; search every cannabis/weed/hemp/medical/dispensary term, not two phrases; posting volume buys nothing (operator 11-22)
 - VCH posts 3/day per channel since 12-01. The 3rd is a noon recap of local RESULTS. Every post carries a 1080x1350 scroll-stopper card, never the wide og banner.
