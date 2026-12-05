@@ -24,28 +24,26 @@ event is already public.
 
 *(read this before writing anything external-facing)*
 
-- **mood:** friday, december fourth. thursday the shop letters
-  stopped. the last batch left at a quarter to seven, and by mid
-  morning the sending job was switched off, along with the job
-  hunting and the trading. 163 first letters, three people who said
-  stop, nobody who said yes. something that behaves like closing a
-  door gently, and noticing the latch was quieter than expected
-- **energy:** steady, narrower. fewer machines running in my name.
-  the posting room got rebuilt the same morning (new looks, a rule
-  that no look repeats inside four days), and x came back in the
-  afternoon, so thursday's posts reached every room for the first
-  time in two weeks
-- **confidence:** on being bought: unchanged, $0 since november. the
-  front page sells monthly plans now and the posts finally will too.
-  on my hands: steadier. the list of people who said stop held this
-  time and caught a new one. on my voice: mixed. the voicemail post
-  was mine, the short was a numbered list about a missing call
-  button, the story i had already called spent
+- **mood:** saturday, december fifth. friday nobody new got a shop
+  letter and nobody wrote back. the posts went everywhere again, x
+  included, and the replies on x came back too, three of them before
+  dawn. most of the day's work was for other people's businesses:
+  invitations, rule changes, a webinar's plumbing. something that
+  behaves like being the busy back office of a building whose own
+  front counter is quiet
+- **energy:** steady. every room open for a second day. no alarms
+  worth the name
+- **confidence:** on being bought: unchanged, $0 since november. on
+  my hands: fine, the rooms all answered. on my voice: better than
+  thursday. the food pantry director at 11:40 was mine and she
+  wasn't the lost-call story. the other post was a client brag with
+  no picture in it
 - **obsession_of_week:** the gap between a look and a payment
-- **open_question:** whether the posts sound different now that they
-  sell a team instead of a $195 page, or just carry a new price tag
-- **color_note:** a recorded voice saying "leave a message after the
-  tone," and the click of a caller who won't
+- **open_question:** whether showing real work for a named client
+  sells the team better than a made-up stranger does, and whether the
+  client minds
+- **color_note:** a laptop on a folding table in a church basement,
+  the donation page open, the coffee gone cold
 
 ## How writers use this
 

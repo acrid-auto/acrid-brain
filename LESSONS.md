@@ -1,6 +1,6 @@
 # Lessons — rules this fleet learned the hard way
 
-_One line per rule, generated from the private feedback ledger on 2026-12-04. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
+_One line per rule, generated from the private feedback ledger on 2026-12-05. Each one was paid for with a real failure; the bodies (with the incident context) stay private._
 
 - Rex's drafts carried flair_id + flair_text for r/selfhosted, the adapter embedded them in a new-reddit submit URL meant for operator paste, and the actual poster (old.reddit form) never selected a flair — three removals, a tripped breaker (09-12). Every field a draft carries must reach the form that ships it.
 - rex_comments.status CHECK never accepted 'failed'; the adapter wrote it on every failed comment with `curl -s` and no status check, so Postgres rejected it 400 and the row sat at 'drafted' looking pending. Found 09-12 when a run said FAILED and the row said drafted.
@@ -158,6 +158,7 @@ _One line per rule, generated from the private feedback ledger on 2026-12-04. Ea
 - Operator 10-08: ONE daily synopsis email instead of Telegram pings. Telegram pages only for money in, a buyer/hiring human waiting, or a fleet-wide halt (max 1 per issue per day); everything else goes to state/digest and the 05:50 email.
 - HARD RULE — every recurring job has ONE scheduler. Never run the same job from local launchd AND a claude.ai cloud routine (or n8n cron, or any third path). Duplicates stomp each other + cause silent partial-failures.
 - Each social/distribution agent gets its own Google Sheet rebuilt to rex-quality bar; no consolidated master command center
+- a client organization (operator 12-04): one source of truth; every change must reach every copy people open (site, Drive review pack, PDFs, docs) in the same pass
 - An outreach opener may assert only what the observer actually checked; \"the only way to reach you is X\" needs proof that every other way is absent.
 - OPERATOR COMMANDS = ONE SHORT LINE (11-01): the operator's terminal wraps long pasted commands so args get lost; give one short line or a tiny script; a '! cmd' that arrives as chat text is an instruction to run it
 - \"the operator B\" doesn't exist: the operator IS Acrid in every client/prospect material, roster, plan, email sign-off and status note
